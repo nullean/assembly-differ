@@ -28,7 +28,7 @@
 
   <!-- tests/: TUnit, AwesomeAssertions and the snapshot packages track the latest stable release -->
   <ItemGroup>
-    <PackageVersion Include="TUnit" Version="1.86.0" />
+    <PackageVersion Include="TUnit" Version="1.87.12" />
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
     <PackageVersion Include="CsCheck" Version="5.0.1" />
     <PackageVersion Include="Nullean.Snapshots.AwesomeAssertions" Version="0.18.0" />
