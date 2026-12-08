@@ -28,7 +28,7 @@ jobs:
     permissions:
       actions: read # read main's ci.yml runs
     steps:
-      - uses: nullean/.github/actions/require-green-main@e21d5f59405aa7078e51825cd4c407191e28562f # v1.6.1
+      - uses: nullean/.github/actions/require-green-main@0fb15f4b8fa934bf33af71b9127816f94ab7380a # v1.6.2
 
   # Native AOT can only compile for the OS/arch it runs on, so each leg compiles its own RID and
   # packs the per-RID tool package. The coordinating build job below takes only the root package and
@@ -56,7 +56,7 @@ jobs:
       with:
         fetch-depth: 1
         persist-credentials: false
-    - uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+    - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
       with:
         cache: false # this workflow publishes what these jobs build; never restore a cache a PR could have written
       env:
@@ -115,7 +115,7 @@ jobs:
         git fetch --prune --unshallow --tags
         echo exit code $?
         git tag --list
-    - uses: jdx/mise-action@924e7c586e33d7d4bae9c14e26c5d22e2beb6e78 # v5.3.0
+    - uses: jdx/mise-action@3277a0f272901982804abc53abd93520db809be4 # v5.4.0
       with:
         cache: false # this workflow publishes what these jobs build; never restore a cache a PR could have written
       env:
@@ -219,6 +219,6 @@ jobs:
         gh release edit "$TAG" --repo "$GITHUB_REPOSITORY" --notes-file "$RUNNER_TEMP/notes.md"
 
   zizmor:
-    uses: nullean/.github/.github/workflows/zizmor.yml@e21d5f59405aa7078e51825cd4c407191e28562f # v1.6.1
+    uses: nullean/.github/.github/workflows/zizmor.yml@0fb15f4b8fa934bf33af71b9127816f94ab7380a # v1.6.2
     permissions:
       contents: read
