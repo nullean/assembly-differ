@@ -14,7 +14,7 @@
   <!-- the tool -->
   <ItemGroup>
     <PackageVersion Include="MinVer" Version="8.0.0" />
-    <PackageVersion Include="Nullean.Argh" Version="0.30.1" />
+    <PackageVersion Include="Nullean.Argh" Version="0.30.3" />
     <PackageVersion Include="Proc" Version="0.22.1" />
     <PackageVersion Include="NuGet.Common" Version="8.0.0" />
     <PackageVersion Include="NuGet.Frameworks" Version="8.0.0" />
@@ -28,11 +28,11 @@
 
   <!-- tests/: TUnit, AwesomeAssertions and the snapshot packages track the latest stable release -->
   <ItemGroup>
-    <PackageVersion Include="TUnit" Version="1.86.0" />
+    <PackageVersion Include="TUnit" Version="1.90.1" />
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
-    <PackageVersion Include="CsCheck" Version="5.0.1" />
-    <PackageVersion Include="Nullean.Snapshots.AwesomeAssertions" Version="0.18.0" />
-    <PackageVersion Include="Nullean.Snapshots.TUnit" Version="0.18.0" />
+    <PackageVersion Include="CsCheck" Version="5.0.2" />
+    <PackageVersion Include="Nullean.Snapshots.AwesomeAssertions" Version="0.18.1" />
+    <PackageVersion Include="Nullean.Snapshots.TUnit" Version="0.18.1" />
     <!-- compiles the old and new fixture assemblies a test diffs -->
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.12.0" />
   </ItemGroup>
@@ -47,6 +47,6 @@
     <!-- under CPM the F# SDK adds no implicit FSharp.Core; Runna.Fs needs 11.0.100 or later -->
     <PackageVersion Include="FSharp.Core" Version="11.0.101" />
     <!-- brings its own Proc and Proc.Fs -->
-    <PackageVersion Include="Runna.Fs" Version="0.2.0" />
+    <PackageVersion Include="Runna.Fs" Version="0.2.1" />
   </ItemGroup>
 </Project>
