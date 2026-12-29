@@ -14,7 +14,7 @@
   <!-- the tool -->
   <ItemGroup>
     <PackageVersion Include="MinVer" Version="8.0.0" />
-    <PackageVersion Include="Nullean.Argh" Version="0.31.1" />
+    <PackageVersion Include="Nullean.Argh" Version="0.31.2" />
     <PackageVersion Include="Proc" Version="0.22.1" />
     <PackageVersion Include="NuGet.Common" Version="8.0.1" />
     <PackageVersion Include="NuGet.Frameworks" Version="8.0.1" />
@@ -28,11 +28,11 @@
 
   <!-- tests/: TUnit, AwesomeAssertions and the snapshot packages track the latest stable release -->
   <ItemGroup>
-    <PackageVersion Include="TUnit" Version="1.94.1" />
+    <PackageVersion Include="TUnit" Version="1.95.10" />
     <PackageVersion Include="AwesomeAssertions" Version="9.6.0" />
     <PackageVersion Include="CsCheck" Version="5.0.2" />
-    <PackageVersion Include="Nullean.Snapshots.AwesomeAssertions" Version="0.25.0" />
-    <PackageVersion Include="Nullean.Snapshots.TUnit" Version="0.25.0" />
+    <PackageVersion Include="Nullean.Snapshots.AwesomeAssertions" Version="0.28.0" />
+    <PackageVersion Include="Nullean.Snapshots.TUnit" Version="0.28.0" />
     <!-- compiles the old and new fixture assemblies a test diffs -->
     <PackageVersion Include="Microsoft.CodeAnalysis.CSharp" Version="5.13.0" />
   </ItemGroup>
